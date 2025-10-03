@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Brew & Beans</title>
+  <meta name="description" content="Learn about Brew & Beans: our story, sourcing, and commitment to quality coffee and community." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen font-sans bg-white text-gray-900">
+  <nav class="bg-white shadow-lg sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16">
+        <div class="flex items-center space-x-2">
+          <span class="text-2xl font-bold text-amber-900">Brew & Beans</span>
+        </div>
+        <div class="hidden md:flex space-x-6 text-sm font-semibold">
+          <a href="index.html" class="hover:text-amber-700">Home</a>
+          <a href="about.html" class="hover:text-amber-700">About Us</a>
+          <a href="menu.html" class="hover:text-amber-700">Menu</a>
+          <a href="contact.html" class="hover:text-amber-700">Contact</a>
+        </div>
+        <div class="md:hidden"><button id="mobile-menu-button-about" class="text-gray-700">Menu</button></div>
+      </div>
+    </div>
+    <div id="mobile-menu-about" class="hidden md:hidden">
+      <a href="index.html" class="block px-4 py-2">Home</a>
+      <a href="about.html" class="block px-4 py-2">About Us</a>
+      <a href="menu.html" class="block px-4 py-2">Menu</a>
+      <a href="contact.html" class="block px-4 py-2">Contact</a>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Hero -->
+    <section class="min-h-screen bg-cover bg-center relative" style="background-image: url('https://images.pexels.com/photos/9566348/pexels-photo-9566348.jpeg?auto=compress&cs=tinysrgb&h=650&w=940');">
+      <div class="absolute inset-0 bg-black/60"></div>
+      <div class="relative z-10 flex items-center justify-center h-full px-6 text-center">
+        <div class="text-white max-w-2xl">
+          <h1 class="text-4xl md:text-5xl font-serif font-bold mb-4">Our Story</h1>
+          <p class="text-lg md:text-xl mb-6">From a small neighborhood roastery to a community hub, Brew & Beans is dedicated to quality, sustainability, and connection.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Story & Sourcing -->
+    <section class="py-12">
+      <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+        <div>
+          <h2 class="text-2xl font-semibold mb-3">Our Commitment</h2>
+          <p class="text-gray-700">We partner with small farms and cooperative organizations to source high-quality beans with transparent origin. Our roastery showcases seasonal profiles and supports ethical trade practices.</p>
+        </div>
+        <div>
+          <img src="https://images.pexels.com/photos/2067628/pexels-photo-2067628.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Coffee beans and roastery" class="w-full rounded shadow" />
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-amber-900 text-white py-8 mt-6">
+    <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div>
+        <h4 class="font-semibold">Visit</h4>
+        <p class="text-sm">123 Bean Street, Coffee District</p>
+        <p class="text-sm">Mon–Sun: 7:00 AM – 7:00 PM</p>
+      </div>
+      <div>
+        <h4 class="font-semibold">Mission</h4>
+        <p class="text-sm">Sustainable sourcing. Thoughtful brewing. Welcoming spaces for all.</p>
+      </div>
+      <div>
+        <h4 class="font-semibold">Connect</h4>
+        <p class="text-sm">info@brewandbeans.example</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const btn2 = document.getElementById('mobile-menu-button-about');
+    const menu2 = document.getElementById('mobile-menu-about');
+    if (btn2 && menu2) {
+      btn2.addEventListener('click', () => menu2.classList.toggle('hidden'));
+    }
+  </script>
+</body>
+</html>
