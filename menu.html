@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brew & Beans Menu</title>
+  <meta name="description" content="Explore Brew & Beans menu: espresso, pour-overs, cold brew, pastries, and seasonal specials." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen font-sans bg-white text-gray-900">
+  <nav class="bg-white shadow-lg sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16">
+        <div class="flex items-center space-x-2"><span class="text-2xl font-bold text-amber-900">Brew & Beans</span></div>
+        <div class="hidden md:flex space-x-6 text-sm font-semibold">
+          <a href="index.html" class="hover:text-amber-700">Home</a>
+          <a href="about.html" class="hover:text-amber-700">About Us</a>
+          <a href="menu.html" class="hover:text-amber-700">Menu</a>
+          <a href="contact.html" class="hover:text-amber-700">Contact</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Hero -->
+    <section class="min-h-screen bg-cover bg-center relative" style="background-image: url('https://images.unsplash.com/photo-1754979094237-8f5230d39b20?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3ODkyNDZ8MHwxfHNlYXJjaHwxfHxlbGVnYW50JTIwY29mZmVlJTIwc2hvcCUyMGRpc3BsYXklMjBjYXNlJTIwd2l0aCUyMHBhc3RyaWVzJTIwYW5kJTIwY29mZmVlJTIwc3RhdGlvbnxlbnwwfDB8fHwxNzU5NTE1OTQwfDA&ixlib=rb-4.1.0&q=80&w=1080');">
+      <div class="absolute inset-0 bg-black/60"></div>
+      <div class="relative z-10 flex items-center justify-center h-full px-6 text-center text-white">
+        <div class="max-w-2xl">
+          <h1 class="text-4xl md:text-5xl font-serif mb-4">Menu Highlights</h1>
+          <p class="text-lg mb-6">From classics to seasonal specialties, crafted with care.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Grid -->
+    <section class="py-12">
+      <div class="max-w-7xl mx-auto px-4">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <article class="border rounded-lg p-4 hover:shadow-lg transition-shadow">
+            <img src="https://images.pexels.com/photos/4354627/pexels-photo-4354627.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Espresso" class="w-full h-40 object-cover rounded mb-2"/>
+            <h3 class="font-semibold mb-1">Espresso</h3>
+            <p class="text-sm text-gray-600">Ristretto, Double Shot</p>
+            <p class="font-semibold mt-2">From $2.50</p>
+          </article>
+          <article class="border rounded-lg p-4 hover:shadow-lg transition-shadow">
+            <img src="https://pixabay.com/get/g807fd2038d28b9f6bcc6481f50335763bc5963301d7f3e4f9fb5eb3af74cdac2af318a646c821a943d93ab0c23dfc33cd699c7f54b530417a52a3ebe833700b0_640.jpg" alt="Pour-over" class="w-full h-40 object-cover rounded mb-2"/>
+            <h3 class="font-semibold mb-1">Pour-Over</h3>
+            <p class="text-sm text-gray-600">Single-origin, freshly ground</p>
+            <p class="font-semibold mt-2">From $3.50</p>
+          </article>
+          <article class="border rounded-lg p-4 hover:shadow-lg transition-shadow">
+            <img src="https://images.unsplash.com/photo-1678569187178-eab3ece6f778?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3ODkyNDZ8MHwxfHNlYXJjaHw1fHxzZWFzb25hbCUyMGxhdHRlcyUyMHdpdGglMjBsYXR0ZSUyMGFydHxlbnwwfDB8fHwxNzU5NTE1OTQzfDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Seasonal latte" class="w-full h-40 object-cover rounded mb-2"/>
+            <h3 class="font-semibold mb-1">Seasonal Latte</h3>
+            <p class="text-sm text-gray-600">Pumpkin spice, peppermint, or your favorite seasonal twist</p>
+            <p class="font-semibold mt-2">From $4.25</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-amber-900 text-white py-8">
+    <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div>
+        <h4 class="font-semibold">Brew & Beans</h4>
+        <p class="text-sm text-amber-200">Quality coffee, friendly space, and community vibes.</p>
+      </div>
+      <div>
+        <h4 class="font-semibold">Hours</h4>
+        <p class="text-sm">Mon–Sun: 7:00 AM – 7:00 PM</p>
+      </div>
+      <div>
+        <h4 class="font-semibold">Contact</h4>
+        <p class="text-sm">info@brewandbeans.example</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
