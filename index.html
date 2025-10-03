@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brew & Beans Coffee Shop</title>
+  <meta name="description" content="Experience cozy vibes and world-class coffee at Brew & Beans. Fresh espresso, pour-over, pastries, and a welcoming space." />
+  <!-- Font imports for category-specific typography -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    // Basic Tailwind config (optional)
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            coffeePrimary: '#6f4e37',
+            coffeeSecondary: '#d6a86b',
+            coffeeAccent: '#e5c07b',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="min-h-screen font-sans bg-white text-gray-900">
+  <!-- Navigation -->
+  <nav class="bg-white shadow-lg sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16">
+        <div class="flex items-center space-x-2">
+          <span class="text-2xl font-bold text-amber-900">Brew & Beans</span>
+        </div>
+        <div class="hidden md:flex space-x-6 text-sm font-semibold">
+          <a href="index.html" class="hover:text-amber-700">Home</a>
+          <a href="about.html" class="hover:text-amber-700">About Us</a>
+          <a href="menu.html" class="hover:text-amber-700">Menu</a>
+          <a href="contact.html" class="hover:text-amber-700">Contact</a>
+        </div>
+        <div class="md:hidden">
+          <button id="mobile-menu-button" class="text-gray-700 focus:outline-none">Menu</button>
+        </div>
+      </div>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden">
+      <a href="index.html" class="block px-4 py-2">Home</a>
+      <a href="about.html" class="block px-4 py-2">About Us</a>
+      <a href="menu.html" class="block px-4 py-2">Menu</a>
+      <a href="contact.html" class="block px-4 py-2">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Hero Section with background image -->
+    <section class="min-h-screen bg-cover bg-center relative" style="background-image: url('https://images.pexels.com/photos/33409064/pexels-photo-33409064.jpeg?auto=compress&cs=tinysrgb&h=650&w=940');">
+      <div class="absolute inset-0 bg-black/60"></div>
+      <div class="relative z-10 flex items-center justify-center h-full px-6">
+        <div class="text-center text-white max-w-2xl">
+          <h1 class="text-4xl md:text-6xl font-bold font-serif mb-4">Brew & Beans</h1>
+          <p class="text-lg md:text-2xl mb-8">Savor expertly crafted espresso, single-origin pours, and daily pastries in a cozy, welcoming space.</p>
+          <div class="flex flex-col sm:flex-row gap-4 justify-center">
+            <a href="menu.html" class="bg-amber-500 hover:bg-amber-600 text-white px-6 py-3 rounded-full font-semibold transition-all">View Menu</a>
+            <a href="contact.html" class="border border-white text-white px-6 py-3 rounded-full font-semibold hover:bg-white hover:text-black transition-all">Find Us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Intro -->
+    <section class="py-12">
+      <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-8">
+        <article class="p-6 border rounded-lg hover:shadow-xl transition-shadow">
+          <img src="https://pixabay.com/get/g28e5d2acd6125d7e92bcdb98f1c5fdcd3618194eb4cd20c6701a4c7b63e7674f40a9236e0ef838ba90405339461d41f51669d1a9982a0362f368deaa5b874bd9_640.jpg" alt="Espresso shot" class="w-full h-40 object-cover rounded mb-4"/>
+          <h3 class="text-xl font-semibold mb-2">Small-Batch Roasting</h3>
+          <p class="text-sm text-gray-600">We roast in small batches to maximize flavor and aroma.</p>
+        </article>
+        <article class="p-6 border rounded-lg hover:shadow-xl transition-shadow">
+          <img src="https://images.pexels.com/photos/8059268/pexels-photo-8059268.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Latte art" class="w-full h-40 object-cover rounded mb-4"/>
+          <h3 class="text-xl font-semibold mb-2">Pour-Over Perfection</h3>
+          <p class="text-sm text-gray-600">Savor precision pour-overs sourced from sustainable farms.</p>
+        </article>
+        <article class="p-6 border rounded-lg hover:shadow-xl transition-shadow">
+          <img src="https://images.unsplash.com/photo-1750506446249-18bc94a1242d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3ODkyNDZ8MHwxfHNlYXJjaHwyfHxhc3NvcnRtZW50JTIwb2YlMjBiYWtlZCUyMHBhc3RyaWVzfGVufDB8MHx8fDE3NTk1MTU5Mzd8MA&ixlib=rb-4.1.0&q=80&w=1080" alt="Assorted pastries" class="w-full h-40 object-cover rounded mb-4"/>
+          <h3 class="text-xl font-semibold mb-2">Fresh Pastries</h3>
+          <p class="text-sm text-gray-600">Daily baked croissants, muffins, and seasonal treats.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-amber-900 text-white py-10">
+    <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-8 items-start">
+      <div>
+        <h3 class="text-2xl font-semibold mb-2">Brew & Beans</h3>
+        <p class="text-sm text-amber-200">Locally roasted coffee, friendly vibes, and a space to linger.</p>
+      </div>
+      <div>
+        <h4 class="font-semibold mb-2">Visit</h4>
+        <p class="text-sm">123 Bean Street, Coffee District</p>
+        <p class="text-sm">Mon–Sun: 7:00 AM – 7:00 PM</p>
+      </div>
+      <div>
+        <h4 class="font-semibold mb-2">Quick Links</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="menu.html" class="hover:underline">Menu</a></li>
+          <li><a href="contact.html" class="hover:underline">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-semibold mb-2">Follow</h4>
+        <div class="flex space-x-3">
+          <a href="#" aria-label="Instagram" class="text-white hover:text-amber-300">Instagram</a>
+          <a href="#" aria-label="Facebook" class="text-white hover:text-amber-300">Facebook</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu toggle
+    const btn = document.getElementById('mobile-menu-button');
+    const menu = document.getElementById('mobile-menu');
+    if (btn && menu) {
+      btn.addEventListener('click', () => {
+        menu.classList.toggle('hidden');
+      });
+    }
+  </script>
+</body>
+</html>
